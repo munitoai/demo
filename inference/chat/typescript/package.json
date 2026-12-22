@@ -10,10 +10,10 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "openai": "^7.71.0"
+    "openai": "^7.74.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.0"
   }
 }
